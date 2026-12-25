@@ -1,0 +1,4 @@
+# 注册 Claude ACP 原生子代理插件
+- insert:
+    - id: subagent-claude-acp
+      name: 'dsh-claude-acp'
